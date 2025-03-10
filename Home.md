@@ -1,4 +1,6 @@
 Welcome to the TEST wiki!
 
-|HEADER|SECOND|THIRD|
-|weed|eeed|dddd|
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
